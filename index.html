@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajay Dwivedi | Python & AI Developer</title>
+
+<style>
+:root {
+  --bg: #0f172a;
+  --card: #111827;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #38bdf8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* ================= HEADER ================= */
+header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header img.profile {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 4px solid var(--accent);
+  animation: zoom 1.2s ease;
+}
+
+header h1 {
+  font-size: 2.6rem;
+  margin: 15px 0 5px;
+}
+
+header h3 {
+  color: var(--accent);
+  min-height: 28px;
+}
+
+header p {
+  color: var(--muted);
+  max-width: 650px;
+}
+
+/* ================= SOCIAL ICONS ================= */
+.socials {
+  margin-top: 25px;
+}
+
+.socials a {
+  display: inline-block;
+  margin: 0 14px;
+}
+
+.icon {
+  width: 38px;
+  height: 38px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.icon:hover {
+  transform: scale(1.25);
+  box-shadow: 0 0 14px rgba(56,189,248,0.7);
+}
+
+/* GitHub white */
+.github {
+  filter: brightness(0) invert(1);
+}
+
+/* LinkedIn blue circle */
+.linkedin {
+  border-radius: 50%;
+}
+
+/* ================= SECTIONS ================= */
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 70px 20px;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  border-left: 5px solid var(--accent);
+  padding-left: 15px;
+}
+
+/* ================= CARDS ================= */
+.card {
+  background: var(--card);
+  padding: 30px;
+  border-radius: 16px;
+  margin-bottom: 25px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s ease;
+}
+
+.card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 30px rgba(56,189,248,0.25);
+}
+
+ul { padding-left: 20px; }
+li { margin-bottom: 10px; }
+
+/* ================= SKILLS ================= */
+.skills span {
+  display: inline-block;
+  background: rgba(56,189,248,0.15);
+  color: var(--accent);
+  padding: 8px 14px;
+  margin: 6px;
+  border-radius: 20px;
+  font-size: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skills span:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 15px rgba(56,189,248,0.5);
+}
+
+/* ================= FOOTER ================= */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #020617;
+  color: var(--muted);
+}
+
+/* ================= ANIMATION ================= */
+@keyframes zoom {
+  from { opacity: 0; transform: scale(0.7); }
+  to { opacity: 1; transform: scale(1); }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="profile.jpg" alt="Ajay Dwivedi" class="profile">
+  <h1>Ajay Dwivedi</h1>
+  <h3 id="typing"></h3>
+  <p>
+    Python & AI Developer specializing in Machine Learning, FastAPI,
+    automation, and intelligent chatbot systems.
+  </p>
+
+  <!-- SOCIAL ICONS -->
+  <div class="socials">
+    <a href="https://github.com/Ajay2002D" target="_blank" title="GitHub">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+           class="icon github" alt="GitHub">
+    </a>
+
+    <a href="https://www.linkedin.com/in/ajay-dwivedi-43594b234/" target="_blank" title="LinkedIn">
+      <img src="linkedin.png" class="icon linkedin" alt="LinkedIn">
+    </a>
+  </div>
+</header>
+
+<section>
+  <h2>Experience</h2>
+  <div class="card">
+    <h3>Python & AI Intern – GenXcellence Software Company</h3>
+    <p><b>Feb 2025 – May 2025 | Indore</b></p>
+    <ul>
+      <li>Built ML & AI-powered applications using Python & FastAPI</li>
+      <li>Developed intelligent chatbot and automation tools</li>
+      <li>Integrated ML models with REST APIs</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>🧠 Memory-Based RAG Chatbot</h3>
+    <ul>
+      <li>LLM-powered chatbot with long-term memory</li>
+      <li>Vector embeddings + Retrieval-Augmented Generation</li>
+      <li>FastAPI backend</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Dual Format Messaging API</h3>
+    <ul>
+      <li>GPT-powered personalized messaging</li>
+      <li>SMS & WhatsApp support</li>
+      <li>Prompt engineering</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>News Content Scraper</h3>
+    <ul>
+      <li>Real-time news scraping</li>
+      <li>BeautifulSoup, Requests, lxml</li>
+      <li>Dynamic HTML handling</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="card">
+    <p><b>MCA</b> – Shri Vaishnav Vidyapeeth Vishwavidyalaya (2025)</p>
+    <p><b>BCA</b> – Govt. Holkar Science College (2023)</p>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="card skills">
+    <span>FastAPI</span><span>NumPy</span><span>Pandas</span>
+    <span>OpenCV</span><span>BeautifulSoup</span><span>Requests</span>
+    <span>OCR</span><span>Python</span><span>Java (basic)</span>
+    <span>SQL</span><span>C</span><span>C++</span>
+  </div>
+</section>
+<section>
+  <h2>Coursework</h2>
+  <div class="card">
+    <ul>
+      <li><b>C and C++</b> – MAKHANLAL CHATURVEDI UNIVERSITY</li>
+      <li><b>Cloud Computing</b> – NPTEL</li>
+      <li><b>Machine Learning & Data Science Bootcamp</b> – Udemy<br>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+
+<footer>
+  © 2026 Ajay Dwivedi | Python & AI Developer
+</footer>
+
+<script>
+/* Typing animation */
+const text = "Python & AI Developer";
+let i = 0;
+function typeEffect() {
+  if (i < text.length) {
+    document.getElementById("typing").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typeEffect, 90);
+  }
+}
+typeEffect();
+
+/* Scroll animation */
+const cards = document.querySelectorAll('.card');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) e.target.classList.add('show');
+  });
+}, { threshold: 0.15 });
+
+cards.forEach(card => observer.observe(card));
+</script>
+
+</body>
+</html>
